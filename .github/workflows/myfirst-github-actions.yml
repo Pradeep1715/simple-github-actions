@@ -1,5 +1,5 @@
 name: Run Shell Commands
-On: [push]
+on: [push]
 
 jobs:
   run-shell-command:
